@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "LeetStreak",
+  "version": "1.0.0",
+  "description": "Displays current submission streak next to all-time max streak on LeetCode.",
+  "content_scripts": [
+    {
+      "matches": ["https://leetcode.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
